@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Send, Image, Paperclip } from "lucide-react";
-import { AIProvider, Message } from "../types";
+import type { AIProvider, Message } from "../types";
 
 interface ChatInterfaceProps {
   activeProvider: AIProvider;

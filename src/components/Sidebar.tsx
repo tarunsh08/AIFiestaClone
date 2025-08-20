@@ -6,7 +6,7 @@ import {
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
-import { Chat } from "../types";
+import type { Chat } from "../types";
 
 interface SidebarProps {
   collapsed: boolean;
